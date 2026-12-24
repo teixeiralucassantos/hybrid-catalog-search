@@ -1,0 +1,5 @@
+services:
+  catalog-search:
+    build: .
+    ports:
+      - "8005:8005"
